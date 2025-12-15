@@ -1,0 +1,69 @@
+"use client";
+import React, { useEffect, useLayoutEffect, useState } from "react";
+// import styles from "./hero.module.css";
+
+const AboutusSec = () => {
+  return (
+    <div
+      className={`relative h-[125vw] sm:h-[56.25vw] flex justify-center w-full transition-all duration-300 !max-w-[1600px]  
+        `}
+      style={{ maxHeight: "calc(100vh - 4.5vw)" }}
+    >
+      {/* <div
+        className="fixed min-w-[100vw] min-h-[98vh] mx-auto top-0 rounded-2xl object-cover -z-10"
+      > */}
+      <video
+        src="/static/img/video.mp4"
+        className={` absolute inset-0 h-full w-full max-w-[1600px] mx-auto  transition-all duration-300  rounded-2xl object-cover  -z-10 `}
+        autoPlay
+        loop
+        muted
+        playsInline
+        controls={false}
+      ></video>
+      <div className="absolute inset-0 bg-gradient-to-t from-transparent to-black rounded-2xl -z-5"></div>
+      {/* </div> */}
+
+      <div
+        className={`relative flex justify-center transition-all duration-300 items-center w-full  z-[999]`}
+        style={{
+          paddingBottom: "max(2.5vw , 1.2rem)",
+          paddingLeft: "max(2.5vw, 0.8rem)",
+        }}
+      >
+        <div
+          className={`-z-10 flex flex-col gap-5 rounded-2xl duration-300  text-center `}
+        >
+          <div className="flex flex-col " style={{ gap: "min(2vw,1rem)" }}>
+            <div
+              className="font-normal text-white md:mb-5 font-gersy"
+              style={{
+                fontSize: "clamp(1.6rem, 3vw, 2.8rem)",
+                marginBottom: "max(.75rem , .75vw)",
+                lineHeight: "clamp(2rem, 3.5vw, 3rem)",
+              }}
+            >
+              It’s your story to tell.
+            </div>
+
+            <div
+              className="not-italic font-normal text-white font-dmSans"
+              style={{
+                fontSize: "clamp(0.7rem, 1.5vw, 0.9rem)",
+                // marginBottom: "max(.75rem , .75vw)",
+                lineHeight: "clamp(1rem, 1.8vw, 1.4rem)",
+              }}
+            >
+              <p className="max-w-[350px] mx-auto  ">
+                Unravel isn’t just about travel; it’s about living new
+                experiences, one unforgettable journey at a time.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default AboutusSec;

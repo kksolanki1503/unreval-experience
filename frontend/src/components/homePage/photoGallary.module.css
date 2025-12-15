@@ -1,0 +1,64 @@
+/* .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+    padding: 16px;
+  }
+  
+  .item {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .large {
+    grid-column: span 2;
+  }
+  
+  .small {
+    grid-column: span 1;
+  }
+  
+  .image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  @media (max-width: 768px) {
+    .large {
+      grid-column: span 1;
+    }
+  } */
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  
+  .item {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .large {
+    grid-column: span 2;
+  }
+  
+  .small {
+    grid-column: span 1;
+  }
+  
+  /* Responsiveness */
+  @media (max-width: 768px) {
+    .gallery {
+      grid-template-columns: 1fr;
+    }
+  
+    .large,
+    .small {
+      grid-column: span 1; /* All items will be in a single column on smaller screens */
+    }
+  }
+  
